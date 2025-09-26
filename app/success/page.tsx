@@ -6,7 +6,7 @@ import styles from "./page.module.css";
 export default function Success() {
   const handleShare = async () => {
     try {
-      const text = `Yay! I just joined the waitlist for ${minikitConfig.frame.name.toUpperCase()}! `;
+      const text = `Just saved my tasks to the blockchain with ${minikitConfig.frame.name.toUpperCase()}! 🔗✅ Decentralized task management is the future! `;
       
       const result = await sdk.actions.composeCast({
         text: text,
@@ -42,11 +42,11 @@ export default function Success() {
             </div>
           </div>
           
-          <h1 className={styles.title}>Welcome to the {minikitConfig.frame.name.toUpperCase()}!</h1>
+          <h1 className={styles.title}>Tasks Saved to Blockchain! 🔗</h1>
           
           <p className={styles.subtitle}>
-            You&apos;re in! We&apos;ll notify you as soon as we launch.<br />
-            Get ready to experience the future of onchain marketing.
+            Your checklist has been permanently stored on the blockchain!<br />
+            Your tasks are now immutable and verifiable forever.
           </p>
 
           <button onClick={handleShare} className={styles.shareButton}>

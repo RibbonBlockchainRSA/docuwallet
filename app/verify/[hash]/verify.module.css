@@ -1,0 +1,309 @@
+.container {
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.main {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.loading {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.loading p {
+  color: #666;
+}
+
+.error {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.errorIcon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.error h2 {
+  color: #dc3545;
+  margin-bottom: 15px;
+}
+
+.error p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.retryButton {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.retryButton:hover {
+  background: #c82333;
+}
+
+.notFound {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.notFoundIcon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.notFound h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.notFound p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.hashInfo {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.hashInfo p {
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.verified {
+  text-align: center;
+  padding: 40px 20px;
+  border-bottom: 2px solid #e9ecef;
+  margin-bottom: 40px;
+}
+
+.verifiedIcon {
+  font-size: 5rem;
+  margin-bottom: 20px;
+}
+
+.verified h1 {
+  color: #28a745;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.verified p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.documentDetails {
+  margin-bottom: 40px;
+}
+
+.documentDetails h2 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.detailRow:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-weight: 600;
+  color: #333;
+  min-width: 150px;
+}
+
+.value {
+  color: #666;
+  text-align: right;
+  flex: 1;
+}
+
+.value.verified {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.hash {
+  background: #f8f9fa;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  word-break: break-all;
+  border: 1px solid #e9ecef;
+}
+
+.hashContainer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.copyButton {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: background-color 0.3s ease;
+}
+
+.copyButton:hover {
+  background: #5a6268;
+}
+
+.blockchainInfo {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 40px;
+}
+
+.blockchainInfo h3 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.homeButton {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.homeButton:hover {
+  transform: translateY(-2px);
+}
+
+.refreshButton {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.refreshButton:hover {
+  background: #218838;
+}
+
+.disclaimer {
+  background: #fff3cd;
+  border: 1px solid #ffeaa7;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.disclaimer p {
+  margin: 0;
+  color: #856404;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+  
+  .main {
+    padding: 20px;
+  }
+  
+  .verified h1 {
+    font-size: 2rem;
+  }
+  
+  .detailRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .value {
+    text-align: left;
+  }
+  
+  .hashContainer {
+    justify-content: flex-start;
+    width: 100%;
+  }
+  
+  .hash {
+    flex: 1;
+    min-width: 0;
+  }
+  
+  .actions {
+    flex-direction: column;
+  }
+}
